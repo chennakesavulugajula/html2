@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>this is simple form</h3>
+    <form>
+       <label>First Name:  </label><br>
+       <input type="text" name="First name" value="enter first name"><br>
+       <label>Second Name:</label><br>
+       <input type="text" name="second name" value="enter second name"><br>
+       <lable>gender:</lable><br>
+       <input type="radio" name="gender" value="male" checked>male
+       <input type="radio" name="gender" value="female">female
+       <input type="radio" name="others" value="others">others<br><br><br>
+       <input type="submit" value="submit">
+       <p>this is the dropdown list</p>
+       <label>cars:</label>
+       <select name="cars">
+        <option>select the car</option>
+        <option value="volvo">volvo</option>
+        <option value="bmw">bmw</option> 
+        <option value="tata safari">tata safari</option>
+        <option value="kia">kia</option>
+        <option value="vitara brezza">vitara brezza</option>
+
+       </select>
+       <button type="button" onclick="alert('hello world!')">click Me</button><br><br>
+       <button type="'button" onclick="alert('this is the normal button')">button</button>
+       <p>Enter the name of your favourite car</p> 
+<input type="text" name="favcar" list="cars"/> 
+<datalist id="cars"> 
+ <option value="BMW"> 
+ <option value="HYUNDAI"> 
+ <option value="PORSCHE"> 
+ <option value="AUDI"> 
+ <option value="FORD"> 
+ <option value="FERRARI"> 
+ <option value="MERCEDES"> 
+</datalist>
+    </form>
+</body>
+</html>

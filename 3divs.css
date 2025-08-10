@@ -1,0 +1,39 @@
+body{
+    margin-top: 200px;
+    background-color: blueviolet;
+    height: 200px;
+}
+.fdiv{
+    border: 10px solid rgb(223, 223, 237);
+    border-radius: 10px solid green;
+    padding: 100px;
+    display: inline-block;
+    height: 50px;
+    margin-left: 150px;
+    background-color:red ;
+
+}
+#sdiv{
+    border: 10px solid rgb(236, 226, 232);
+    border-radius: 10px solid black;
+    padding: 100px;
+    display: inline-block;
+    height: 50px;
+    margin-left: 150px;
+    background-color: green;
+}
+.tdiv{
+    border: 10px solid rgb(232, 240, 237);
+    border-radius: 10px solid blue;
+    padding: 100px;
+    display: inline-block;
+    height: 50px;
+    margin-left: 150px;
+    background-color: yellow;
+}
+button{
+    padding: 10px;
+    border: 3px solid black;
+    border-radius: 2px;
+    background-color: green;
+}

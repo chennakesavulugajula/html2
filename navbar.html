@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Navigation Bar</title>
+    <style>
+        .nav {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: blueviolet;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            font-size: 30px;
+        }
+
+        .nav ul {
+            list-style: none;
+            margin: 0;
+            
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 20px;
+        }
+        .nav-right li:hover{
+            color: red;
+            text-decoration: double;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul class="nav-left">
+            <li>Mywebsite</li>
+        </ul>
+        <ul class="nav-right">
+            <li>Home</li>
+            <li>Login</li>
+            <li>Register</li>
+        </ul>
+    </nav>
+</body>
+</html>
